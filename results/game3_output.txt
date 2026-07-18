@@ -1,0 +1,144 @@
+Round 1
+North : 6 , clubs
+South : 4 , spades
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 0
+Round 2
+North : 7 , clubs
+South : 6 , coins
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 0
+Round 3
+North : 8 , coins
+South : 5 , spades
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 2
+Round 4
+North : 4 , cups
+South : 10 , coins
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 4
+Round 5
+North : 10 , clubs
+South : 10 , spades
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 8
+Round 6
+North : 2 , cups
+South : 1 , cups
+Briscola : 3 , cups
+Leader : North
+Winner : South
+Points : 11
+Round 7
+North : 4 , coins
+South : 7 , cups
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 0
+Round 8
+North : 9 , coins
+South : 3 , clubs
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 13
+Round 9
+North : 1 , spades
+South : 9 , clubs
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 14
+Round 10
+North : 4 , cups
+South : 4 , clubs
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 0
+Round 11
+North : 1 , clubs
+South : 6 , spades
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 11
+Round 12
+North : 4 , cups
+South : 8 , clubs
+Briscola : 3 , cups
+Leader : South
+Winner : North
+Points : 2
+Round 13
+North : 1 , clubs
+South : 2 , spades
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 11
+Round 14
+North : 3 , clubs
+South : 8 , spades
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 12
+Round 15
+North : 8 , spades
+South : 1 , clubs
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 13
+Round 16
+North : 8 , clubs
+South : 8 , coins
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 4
+Round 17
+North : 3 , spades
+South : 8 , coins
+Briscola : 3 , cups
+Leader : North
+Winner : North
+Points : 12
+Round 18
+North : 5 , clubs
+South : 5 , cups
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 0
+Round 19
+North : 1 , spades
+South : 1 , coins
+Briscola : 3 , cups
+Leader : South
+Winner : South
+Points : 22
+Round 20
+North : 4 , cups
+South : 1 , spades
+Briscola : 3 , cups
+Leader : South
+Winner : North
+Points : 11
+----
+Winner : South
+Total Points South : 96
+Total Points North : 54

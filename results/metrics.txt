@@ -1,0 +1,27 @@
+Briscola pipeline metrics (crop-SIFT + template selector)
+=========================================================
+
+### game1 ###
+A_card     = 37/40 = 0.925
+A_player   = 39/40 = 0.975
+A_briscola = 1/1   (we said 1-clubs, truth 1-clubs)
+A_result   = 0/3 = 0.000   (we said North 54 South 52, truth North 53 South 67)
+
+### game2 ###
+A_card     = 36/40 = 0.900
+A_player   = 35/40 = 0.875
+A_briscola = 1/1   (we said 4-spades, truth 4-spades)
+A_result   = 0/3 = 0.000   (we said North 60 South 50, truth North 59 South 61)
+
+### game3 ###
+A_card     = 20/40 = 0.500
+A_player   = 26/40 = 0.650
+A_briscola = 1/1   (we said 3-cups, truth 3-cups)
+A_result   = 0/3 = 0.000   (we said North 54 South 96, truth North 70 South 50)
+
+### game4 ###
+A_card     = 36/40 = 0.900
+A_player   = 39/40 = 0.975
+A_briscola = 1/1   (we said 6-coins, truth 6-coins)
+A_result   = 1/3 = 0.333   (we said North 63 South 69, truth North 63 South 57)
+
